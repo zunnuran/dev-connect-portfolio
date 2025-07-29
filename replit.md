@@ -4,6 +4,14 @@
 
 This is a modern full-stack developer portfolio application built with React and Node.js. The application showcases Alex Johnson's work as a full-stack developer, featuring projects, testimonials, skills, and an AI-powered chatbot. It uses a clean, modern design with dark/light theme support and responsive layouts.
 
+## Recent Changes (January 29, 2025)
+
+✓ Added project detail popup modals with comprehensive project information
+✓ Implemented expandable skill categories with "View More" functionality  
+✓ Created testimonial carousel slider with navigation controls
+✓ Enhanced project cards with hover effects and click interactions
+✓ Added detailed project features, timelines, and call-to-action sections
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
