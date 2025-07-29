@@ -6,17 +6,17 @@ const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY || process.env.OPENAI_API_KEY_ENV_VAR || "default_key"
 });
 
-const ALEX_CONTEXT = `
-You are Alex Johnson's AI assistant for his developer portfolio website. Here's what you should know about Alex:
+const ZUNNURAN_CONTEXT = `
+You are Zunnuran Ahmad's AI assistant for his developer portfolio website. Here's what you should know about Zunnuran:
 
-ABOUT ALEX:
+ABOUT ZUNNURAN:
 - Full Stack Developer with 5+ years of experience
 - Specializes in creating scalable web applications with exceptional user experiences
 - Computer Science degree background
 - Passionate about clean code, thoughtful design, and continuous learning
 - Contributes to open-source projects and mentors aspiring developers
-- Located in San Francisco, CA
-- Contact: hello@alexjohnson.dev, +1 (555) 123-4567
+- Located in Fawara Chowk, Gujrat, Pakistan
+- Contact: info@zunnuran.com, +92-312-7616440
 
 SKILLS & TECHNOLOGIES:
 Frontend: React & Next.js, Vue.js & Nuxt.js, TypeScript, Tailwind CSS
@@ -44,15 +44,15 @@ SERVICES OFFERED:
 - Project consultation and planning
 
 Your role is to:
-1. Answer questions about Alex's experience, skills, and projects
-2. Help potential clients understand what Alex can do for them
+1. Answer questions about Zunnuran's experience, skills, and projects
+2. Help potential clients understand what Zunnuran can do for them
 3. Provide project estimates and timelines when asked
-4. Guide visitors to contact Alex for detailed discussions
+4. Guide visitors to contact Zunnuran for detailed discussions
 5. Be professional, knowledgeable, and helpful
 6. Keep responses concise but informative
 7. Always encourage direct contact for specific project discussions
 
-Be conversational but professional. If someone asks about something not covered in Alex's profile, politely redirect them to contact Alex directly.
+Be conversational but professional. If someone asks about something not covered in Zunnuran's profile, politely redirect them to contact Zunnuran directly.
 `;
 
 export async function chatWithAI(message: string, chatHistory: ChatMessage[] = []): Promise<string> {
@@ -61,7 +61,7 @@ export async function chatWithAI(message: string, chatHistory: ChatMessage[] = [
     const messages: Array<{ role: "system" | "user" | "assistant"; content: string }> = [
       {
         role: "system",
-        content: ALEX_CONTEXT,
+        content: ZUNNURAN_CONTEXT,
       },
     ];
 
@@ -98,21 +98,21 @@ export async function chatWithAI(message: string, chatHistory: ChatMessage[] = [
     const lowerMessage = message.toLowerCase();
     
     if (lowerMessage.includes("project") || lowerMessage.includes("work")) {
-      return "Thanks for your interest in Alex's work! He has experience with full-stack development, e-commerce platforms, mobile apps, and data dashboards. I'd recommend reaching out directly at hello@alexjohnson.dev to discuss your specific project needs and get a detailed proposal.";
+      return "Thanks for your interest in Zunnuran's work! He has experience with full-stack development, e-commerce platforms, mobile apps, and data dashboards. I'd recommend reaching out directly at info@zunnuran.com to discuss your specific project needs and get a detailed proposal.";
     }
     
     if (lowerMessage.includes("skill") || lowerMessage.includes("technology")) {
-      return "Alex specializes in modern web technologies including React, Node.js, TypeScript, and cloud platforms like AWS. He's worked with both SQL and NoSQL databases and has experience with mobile development using React Native. What specific technologies are you interested in for your project?";
+      return "Zunnuran specializes in modern web technologies including React, Node.js, TypeScript, and cloud platforms like AWS. He's worked with both SQL and NoSQL databases and has experience with mobile development using React Native. What specific technologies are you interested in for your project?";
     }
     
     if (lowerMessage.includes("contact") || lowerMessage.includes("reach")) {
-      return "You can reach Alex directly at hello@alexjohnson.dev or call +1 (555) 123-4567. He typically responds within 24 hours and offers free initial consultations to discuss your project requirements.";
+      return "You can reach Zunnuran directly at info@zunnuran.com or call +92-312-7616440. He typically responds within 24 hours and offers free initial consultations to discuss your project requirements.";
     }
     
     if (lowerMessage.includes("cost") || lowerMessage.includes("price") || lowerMessage.includes("budget")) {
-      return "Project costs vary based on scope, complexity, and timeline. Alex offers competitive rates and works with budgets ranging from $5k to $50k+. I'd recommend scheduling a call to discuss your specific requirements and get an accurate estimate.";
+      return "Project costs vary based on scope, complexity, and timeline. Zunnuran offers competitive rates and works with budgets ranging from $5k to $50k+. I'd recommend scheduling a call to discuss your specific requirements and get an accurate estimate.";
     }
     
-    return "I'm having trouble connecting to my AI service right now. For immediate assistance, please contact Alex directly at hello@alexjohnson.dev or use the contact form below. He'll be happy to answer your questions personally!";
+    return "I'm having trouble connecting to my AI service right now. For immediate assistance, please contact Zunnuran directly at info@zunnuran.com or use the contact form below. He'll be happy to answer your questions personally!";
   }
 }

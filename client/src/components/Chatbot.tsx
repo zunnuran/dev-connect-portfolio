@@ -19,7 +19,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: "1",
-      message: "Hi! I'm Alex's AI assistant. I can help you learn more about his work, skills, or answer questions about potential projects. What would you like to know?",
+      message: "Hi! I'm Zunnuran's AI assistant. I can help you learn more about his work, skills, or answer questions about potential projects. What would you like to know?",
       sender: "bot",
       timestamp: new Date(),
     },

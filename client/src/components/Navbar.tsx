@@ -40,7 +40,7 @@ export default function Navbar() {
       <div className="container-max">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
-            <span className="text-xl font-bold gradient-text">Alex Johnson</span>
+            <span className="text-xl font-bold gradient-text">Zunnuran Ahmad</span>
           </div>
           
           <div className="hidden md:block">

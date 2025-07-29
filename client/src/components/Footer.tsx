@@ -34,7 +34,7 @@ export default function Footer() {
       <div className="container-max section-padding">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-2xl font-bold gradient-text mb-4">Alex Johnson</h3>
+            <h3 className="text-2xl font-bold gradient-text mb-4">Zunnuran Ahmad</h3>
             <p className="text-slate-300 mb-6 max-w-md">
               Full Stack Developer passionate about creating innovative digital solutions that drive business growth.
             </p>
@@ -83,7 +83,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-slate-700 mt-12 pt-8 text-center text-slate-400">
-          <p>&copy; 2024 Alex Johnson. All rights reserved. Built with passion and modern web technologies.</p>
+          <p>&copy; 2025 Zunnuran Ahmad. All rights reserved. Built with passion and modern web technologies.</p>
         </div>
       </div>
     </footer>

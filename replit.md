@@ -1,11 +1,14 @@
-# Alex Johnson Developer Portfolio
+# Zunnuran Ahmad Developer Portfolio
 
 ## Overview
 
-This is a modern full-stack developer portfolio application built with React and Node.js. The application showcases Alex Johnson's work as a full-stack developer, featuring projects, testimonials, skills, and an AI-powered chatbot. It uses a clean, modern design with dark/light theme support and responsive layouts.
+This is a modern full-stack developer portfolio application built with React and Node.js. The application showcases Zunnuran Ahmad's work as a full-stack developer, featuring projects, testimonials, skills, and an AI-powered chatbot. It uses a clean, modern design with dark/light theme support and responsive layouts.
 
 ## Recent Changes (January 29, 2025)
 
+✓ Personalized portfolio for Zunnuran Ahmad with professional photo
+✓ Updated contact information (info@zunnuran.com, +92-312-7616440, Gujrat, Pakistan)
+✓ Customized AI chatbot context with Zunnuran's information
 ✓ Added project detail popup modals with comprehensive project information
 ✓ Implemented expandable skill categories with "View More" functionality  
 ✓ Created testimonial carousel slider with navigation controls

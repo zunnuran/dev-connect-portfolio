@@ -1,5 +1,6 @@
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import zunnuranPhoto from "@assets/image_1753784443186.png";
 
 export default function Hero() {
   const scrollToSection = (href: string) => {
@@ -15,7 +16,7 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="animate-slide-up">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              Hi, I'm <span className="gradient-text">Alex Johnson</span>
+              Hi, I'm <span className="gradient-text">Zunnuran Ahmad</span>
             </h1>
             <p className="text-xl sm:text-2xl text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
               Full Stack Developer crafting digital experiences that drive business growth and user engagement.
@@ -43,8 +44,8 @@ export default function Hero() {
           
           <div className="relative animate-fade-in">
             <img 
-              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=800" 
-              alt="Alex Johnson - Professional Developer" 
+              src={zunnuranPhoto} 
+              alt="Zunnuran Ahmad - Professional Developer" 
               className="rounded-2xl shadow-2xl w-full max-w-md mx-auto lg:max-w-full object-cover aspect-square"
             />
             
