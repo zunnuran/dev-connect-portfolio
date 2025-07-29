@@ -43,11 +43,13 @@ export default function Hero() {
           </div>
           
           <div className="relative animate-fade-in">
-            <img 
-              src={zunnuranPhoto} 
-              alt="Zunnuran Ahmad - Professional Developer" 
-              className="rounded-2xl shadow-2xl w-full max-w-md mx-auto lg:max-w-full object-cover aspect-square"
-            />
+            <div className="bg-gradient-to-br from-slate-300 to-slate-400 dark:from-slate-600 dark:to-slate-700 rounded-2xl p-8 shadow-2xl">
+              <img 
+                src={zunnuranPhoto} 
+                alt="Zunnuran Ahmad - Professional Developer" 
+                className="rounded-xl w-full max-w-md mx-auto lg:max-w-full object-cover aspect-square"
+              />
+            </div>
             
             {/* Floating elements */}
             <div className="absolute -top-4 -right-4 w-20 h-20 bg-primary rounded-full opacity-20 animate-float"></div>
