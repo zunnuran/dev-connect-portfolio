@@ -7,36 +7,36 @@ export default function Skills() {
 
   const skillCategories = [
     {
-      title: "Frontend",
+      title: "Web Development",
       icon: Code,
       color: "text-blue-500",
       bgColor: "bg-blue-100 dark:bg-blue-900",
-      skills: ["React & Next.js", "Vue.js & Nuxt.js", "TypeScript", "Tailwind CSS"],
-      additionalSkills: ["Angular", "Svelte", "JavaScript ES6+", "HTML5 & CSS3", "Sass & Less", "Webpack & Vite", "Responsive Design", "Progressive Web Apps"]
+      skills: ["React & Next.js", "Vue.js & Nuxt.js", "TypeScript", "Responsive Design"],
+      additionalSkills: ["Angular", "JavaScript ES6+", "HTML5 & CSS3", "Tailwind CSS", "Bootstrap", "Sass & Less", "Webpack & Vite", "Progressive Web Apps", "SEO Optimization"]
     },
     {
-      title: "Backend",
+      title: "Software Development",
       icon: Server,
       color: "text-emerald-500",
       bgColor: "bg-emerald-100 dark:bg-emerald-900",
-      skills: ["Node.js & Express", "Python & Django", "GraphQL & REST", "Microservices"],
-      additionalSkills: ["FastAPI", "Flask", "Nest.js", "Serverless Functions", "API Gateway", "WebSocket", "Message Queues", "Authentication & JWT"]
+      skills: ["Node.js & Express", "Python & Django", "PHP & Laravel", "API Development"],
+      additionalSkills: ["FastAPI", "Flask", "Nest.js", "GraphQL & REST", "Microservices", "Serverless Functions", "WebSocket", "Authentication & JWT", "POS Systems"]
     },
     {
-      title: "Database",
+      title: "Mobile Apps",
       icon: Database,
       color: "text-purple-500",
       bgColor: "bg-purple-100 dark:bg-purple-900",
-      skills: ["PostgreSQL", "MongoDB", "Redis", "Firebase"],
-      additionalSkills: ["MySQL", "DynamoDB", "Elasticsearch", "Database Design", "Query Optimization", "Data Modeling", "Backup & Recovery", "Database Security"]
+      skills: ["React Native", "Flutter", "iOS Development", "Android Development"],
+      additionalSkills: ["Cross-platform Apps", "Native Development", "App Store Publishing", "Push Notifications", "In-app Payments", "Offline Storage", "App Performance", "UI/UX Design"]
     },
     {
-      title: "DevOps",
+      title: "POS Solutions",
       icon: Cloud,
       color: "text-orange-500",
       bgColor: "bg-orange-100 dark:bg-orange-900",
-      skills: ["AWS & Azure", "Docker & K8s", "CI/CD Pipelines", "Monitoring"],
-      additionalSkills: ["Google Cloud", "Terraform", "Jenkins", "GitHub Actions", "Load Balancing", "Auto Scaling", "Security Scanning", "Performance Testing"]
+      skills: ["Point-of-Sale Systems", "Inventory Management", "Payment Processing", "Business Analytics"],
+      additionalSkills: ["Retail Software", "Sales Reporting", "Barcode Scanning", "Multi-location Support", "Cloud POS", "Offline Mode", "Receipt Printing", "Customer Management"]
     }
   ];
 
@@ -52,9 +52,9 @@ export default function Skills() {
     <section id="skills" className="section-padding bg-white dark:bg-slate-800">
       <div className="container-max">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Skills & Technologies</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Technical Skills & Technologies</h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            Proficient in modern web technologies and frameworks
+            Expert in web development, mobile app development, software engineering, and POS solutions using modern technologies and frameworks for businesses in Pakistan and globally
           </p>
         </div>
 

@@ -57,9 +57,9 @@ export default function Portfolio() {
     <section id="portfolio" className="section-padding bg-slate-50 dark:bg-slate-900">
       <div className="container-max">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Featured Projects</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Portfolio - Web Development & Software Projects</h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            A showcase of my recent work, from e-commerce platforms to data visualization tools
+            Showcase of web development projects, mobile applications, e-commerce platforms, and POS solutions built for clients in Pakistan and globally
           </p>
         </div>
 

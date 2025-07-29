@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://zunnuran.com/sitemap.xml
+
+# Allow all search engines to crawl the site
+# This is a professional portfolio website for Zunnuran Ahmad
+# Specializing in web development, mobile apps, and POS solutions

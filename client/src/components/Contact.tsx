@@ -99,7 +99,7 @@ export default function Contact() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Get In Touch</h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            Ready to start your next project? Let's discuss how I can help bring your ideas to life.
+            Ready for professional web development, mobile app development, or POS solutions? Contact Zunnuran Ahmad for custom software development in Pakistan.
           </p>
         </div>
 

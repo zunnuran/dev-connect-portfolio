@@ -44,8 +44,8 @@ export class MemStorage implements IStorage {
     const sampleProjects: Project[] = [
       {
         id: "1",
-        title: "ShopSmart E-commerce",
-        description: "Full-stack e-commerce platform with payment integration, inventory management, and admin dashboard.",
+        title: "ShopSmart E-commerce Platform",
+        description: "Complete e-commerce solution with payment processing, inventory management, and business analytics. Custom-built for retail businesses in Pakistan.",
         image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         technologies: ["React", "Node.js", "MongoDB"],
         liveUrl: "https://shopsmart-demo.com",
@@ -55,8 +55,8 @@ export class MemStorage implements IStorage {
       },
       {
         id: "2",
-        title: "Analytics Dashboard",
-        description: "Real-time data visualization platform with interactive charts and customizable reports.",
+        title: "Business Analytics Dashboard",
+        description: "Real-time data visualization platform with interactive charts, customizable reports, and business intelligence for data-driven decisions.",
         image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         technologies: ["Vue.js", "D3.js", "Firebase"],
         liveUrl: "https://analytics-dashboard-demo.com",
@@ -67,7 +67,7 @@ export class MemStorage implements IStorage {
       {
         id: "3",
         title: "FitTracker Mobile App",
-        description: "Cross-platform fitness tracking app with social features and AI-powered recommendations.",
+        description: "Cross-platform fitness tracking mobile application with social features, AI-powered recommendations, and health monitoring for iOS and Android.",
         image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         technologies: ["React Native", "Express", "PostgreSQL"],
         liveUrl: "https://fittracker-app.com",
@@ -77,12 +77,12 @@ export class MemStorage implements IStorage {
       },
       {
         id: "4",
-        title: "TaskFlow SaaS",
-        description: "Project management SaaS with team collaboration, time tracking, and advanced reporting.",
+        title: "POS Management System",
+        description: "Complete point-of-sale software solution with inventory management, sales reporting, and customer management for retail businesses.",
         image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
-        technologies: ["Next.js", "GraphQL", "Prisma"],
-        liveUrl: "https://taskflow-saas.com",
-        githubUrl: "https://github.com/alexjohnson/taskflow",
+        technologies: ["React", "Node.js", "PostgreSQL", "Payment Gateway"],
+        liveUrl: "https://pos-system-demo.com",
+        githubUrl: "https://github.com/zunnuran/pos-system",
         featured: 1,
         createdAt: new Date(),
       },

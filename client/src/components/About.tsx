@@ -20,14 +20,16 @@ export default function About() {
 
           <div className="space-y-6">
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              With over 5 years of experience in full-stack development, I specialize in creating scalable web applications 
-              that deliver exceptional user experiences. My journey began with a Computer Science degree, but my real education 
-              came from building real-world solutions for clients across various industries.
+              With over 5 years of experience in full-stack web development and software engineering, I specialize in creating 
+              scalable web applications, mobile app development, and custom POS solutions that deliver exceptional user experiences. 
+              My expertise spans from e-commerce platforms to enterprise software development, helping businesses across Pakistan 
+              and globally digitize their operations.
             </p>
             
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              I believe in the power of clean code, thoughtful design, and continuous learning. When I'm not coding, 
-              you'll find me exploring new technologies, contributing to open-source projects, or mentoring aspiring developers.
+              I specialize in modern web technologies, mobile app development for iOS and Android, custom software solutions, 
+              and point-of-sale (POS) systems. Whether you need a responsive website, cross-platform mobile application, 
+              or complete digital transformation, I deliver clean code and thoughtful design that drives business growth.
             </p>
 
             <div className="grid grid-cols-2 gap-6 pt-6">
