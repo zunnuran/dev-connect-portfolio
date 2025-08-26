@@ -19,7 +19,7 @@ export default function Hero() {
               Hi, I'm <span className="gradient-text">Zunnuran Ahmad</span>
             </h1>
             <p className="text-xl sm:text-2xl text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
-              Full Stack Developer specializing in web development, mobile apps, POS solutions, and software engineering in Pakistan.
+              Full Stack Developer specializing in web development, mobile apps, custom solutions, and software engineering in Pakistan.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
@@ -46,7 +46,7 @@ export default function Hero() {
             <img 
               src={zunnuranPhoto} 
               alt="Zunnuran Ahmad - Professional Developer" 
-              className="rounded-2xl shadow-2xl w-full max-w-md mx-auto lg:max-w-full object-cover aspect-square"
+              className="rounded-2xl shadow-2xl w-2/3 max-w-md mx-auto lg:max-w-full object-cover aspect-square"
             />
             
             {/* Floating elements */}

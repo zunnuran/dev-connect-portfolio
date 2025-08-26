@@ -87,7 +87,7 @@ export default function Contact() {
     {
       icon: MapPin,
       title: "Location",
-      value: "Fawara Chowk, Gujrat, Pakistan",
+      value: "Gujrat, Pakistan",
       color: "text-purple-500",
       bgColor: "bg-purple-100 dark:bg-purple-900",
     },
@@ -99,7 +99,7 @@ export default function Contact() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Get In Touch</h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            Ready for professional web development, mobile app development, or POS solutions? Contact Zunnuran Ahmad for custom software development in Pakistan.
+            Ready for professional web development, mobile app development, or custom solutions? Contact Zunnuran Ahmad for custom software development in Pakistan.
           </p>
         </div>
 
@@ -122,11 +122,7 @@ export default function Contact() {
             })}
 
             <div className="pt-8">
-              <img 
-                src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-                alt="Modern office workspace" 
-                className="rounded-xl shadow-lg w-full object-cover"
-              />
+            {/*  any image here */}
             </div>
           </div>
 

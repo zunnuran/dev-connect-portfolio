@@ -20,8 +20,8 @@ export default function About() {
 
           <div className="space-y-6">
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              With over 5 years of experience in full-stack web development and software engineering, I specialize in creating 
-              scalable web applications, mobile app development, and custom POS solutions that deliver exceptional user experiences. 
+              With over 6 years of experience in full-stack web development and software engineering, I specialize in creating
+              scalable web applications, mobile app development, and custom solutions that deliver exceptional user experiences.
               My expertise spans from e-commerce platforms to enterprise software development, helping businesses across Pakistan 
               and globally digitize their operations.
             </p>

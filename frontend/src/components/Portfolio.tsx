@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ExternalLink, Github, ArrowRight, X, Calendar, Star } from "lucide-react";
+import { ExternalLink, Github, ArrowRight, Calendar, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -59,7 +59,7 @@ export default function Portfolio() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Portfolio - Web Development & Software Projects</h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            Showcase of web development projects, mobile applications, e-commerce platforms, and POS solutions built for clients in Pakistan and globally
+            Showcase of web development projects, mobile applications, e-commerce platforms, and custom solutions built for clients in Pakistan and globally
           </p>
         </div>
 
@@ -103,24 +103,26 @@ export default function Portfolio() {
                 <div className="flex justify-between items-center">
                   <div className="flex space-x-4">
                     {project.liveUrl && (
-                      <a 
+                      <a
+                          aria-disabled
                         href={project.liveUrl} 
                         target="_blank" 
                         rel="noopener noreferrer"
                         onClick={(e) => e.stopPropagation()}
-                        className="text-primary hover:text-primary/80 transition-colors text-sm font-medium flex items-center"
+                        className="text-primary hover:text-primary/80 transition-colors text-sm font-medium flex items-center disabled"
                       >
                         <ExternalLink className="mr-1 h-4 w-4" />
                         Live Demo
                       </a>
                     )}
                     {project.githubUrl && (
-                      <a 
+                      <a
+                          aria-disabled
                         href={project.githubUrl} 
                         target="_blank" 
                         rel="noopener noreferrer"
                         onClick={(e) => e.stopPropagation()}
-                        className="text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300 transition-colors text-sm font-medium flex items-center"
+                        className="text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300 transition-colors text-sm font-medium flex items-center disabled"
                       >
                         <Github className="mr-1 h-4 w-4" />
                         Code

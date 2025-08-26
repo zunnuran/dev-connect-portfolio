@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import useEmblaCarousel from "embla-carousel-react";
 import { useCallback, useEffect, useState } from "react";
 import type { Testimonial } from "@shared/schema";
+import avatar from "@assets/avatar.svg";
 
 export default function Testimonials() {
   const { data: testimonials, isLoading } = useQuery<Testimonial[]>({
@@ -143,7 +144,7 @@ export default function Testimonials() {
                       </p>
                       <div className="flex items-center">
                         <img 
-                          src={testimonial.avatar} 
+                          src={avatar}
                           alt={`${testimonial.name} testimonial`}
                           className="w-12 h-12 rounded-full mr-4 object-cover"
                         />

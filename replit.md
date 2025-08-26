@@ -25,7 +25,7 @@ This is a modern full-stack developer portfolio application built with React and
 ✓ Created testimonial carousel slider with navigation controls
 ✓ Enhanced project cards with hover effects and click interactions
 ✓ Added detailed project features, timelines, and call-to-action sections
-✓ SEO optimization implemented with relevant keywords for web development, software development, mobile apps, and POS solutions
+✓ SEO optimization implemented with relevant keywords for web development, software development, mobile apps, and Custom solutions
 
 ## User Preferences
 

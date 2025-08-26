@@ -1,10 +1,11 @@
 import { useState, useEffect } from "react";
-import { Moon, Sun, Menu, X } from "lucide-react";
-import { useTheme } from "./ThemeProvider";
+import { Menu, X } from "lucide-react";
+// import { Moon, Sun } from "lucide-react";
+// import { useTheme } from "./ThemeProvider";
 import { Button } from "@/components/ui/button";
 
 export default function Navbar() {
-  const { theme, toggleTheme } = useTheme();
+  // const { theme, toggleTheme } = useTheme();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -58,18 +59,18 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center space-x-4">
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={toggleTheme}
-              className="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700"
-            >
-              {theme === "dark" ? (
-                <Sun className="h-5 w-5" />
-              ) : (
-                <Moon className="h-5 w-5" />
-              )}
-            </Button>
+            {/*<Button*/}
+            {/*  variant="ghost"*/}
+            {/*  size="sm"*/}
+            {/*  onClick={toggleTheme}*/}
+            {/*  className="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700"*/}
+            {/*>*/}
+            {/*  {theme === "dark" ? (*/}
+            {/*    <Sun className="h-5 w-5" />*/}
+            {/*  ) : (*/}
+            {/*    <Moon className="h-5 w-5" />*/}
+            {/*  )}*/}
+            {/*</Button>*/}
             
             <Button
               variant="ghost"

@@ -19,8 +19,8 @@ export default function Skills() {
       icon: Server,
       color: "text-emerald-500",
       bgColor: "bg-emerald-100 dark:bg-emerald-900",
-      skills: ["Node.js & Express", "Python & Django", "PHP & Laravel", "API Development"],
-      additionalSkills: ["FastAPI", "Flask", "Nest.js", "GraphQL & REST", "Microservices", "Serverless Functions", "WebSocket", "Authentication & JWT", "POS Systems"]
+      skills: ["Node.js & Express", "PHP & Laravel", "API Development", "Custom Desktop Solutions"],
+      additionalSkills: ["Nest.js", "GraphQL & REST", "Microservices", "Serverless Functions", "WebSocket", "Authentication & JWT", "Custom Applications"]
     },
     {
       title: "Mobile Apps",
@@ -31,12 +31,12 @@ export default function Skills() {
       additionalSkills: ["Cross-platform Apps", "Native Development", "App Store Publishing", "Push Notifications", "In-app Payments", "Offline Storage", "App Performance", "UI/UX Design"]
     },
     {
-      title: "POS Solutions",
+      title: "Custom Solutions",
       icon: Cloud,
       color: "text-orange-500",
       bgColor: "bg-orange-100 dark:bg-orange-900",
-      skills: ["Point-of-Sale Systems", "Inventory Management", "Payment Processing", "Business Analytics"],
-      additionalSkills: ["Retail Software", "Sales Reporting", "Barcode Scanning", "Multi-location Support", "Cloud POS", "Offline Mode", "Receipt Printing", "Customer Management"]
+      skills: [ "Tailored Software Development", "System Integration", "Workflow Optimization", "Cross-Platform Compatibility" ],
+      additionalSkills: [ "Custom Dashboards & Reporting", "API Development & Integration", "Scalable Architecture Design", "Cloud & On-Premise Deployment", "User Access Management", "Offline Functionality Support", "Multi-language & Regionalization", "Custom UI/UX Design", "Role-Based Permissions", "Modular Feature Expansion" ]
     }
   ];
 
@@ -54,7 +54,7 @@ export default function Skills() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4 gradient-text">Technical Skills & Technologies</h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            Expert in web development, mobile app development, software engineering, and POS solutions using modern technologies and frameworks for businesses in Pakistan and globally
+            Expert in web development, mobile app development, software engineering, and custom solutions using modern technologies and frameworks for businesses in Pakistan and globally
           </p>
         </div>
 
